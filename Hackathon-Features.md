@@ -29,6 +29,8 @@ Wären wohl nicht verkehrt:
 Wir sollten hier Features sammeln, die man noch zusätzlich einbauen könnte.
 Dazu darf gerne jeder einfach eine eigene Liste anlegen; doppeltes/widersprüchliches/... ist okay.
 
+**Dieses wiki ist ein git! Wer es nicht klonen möchte und für jede Änderung einen machen möchte, der kann mich aber auch einfach anmailen*
+
 ## archi
 1. Umbau der DB auf ERM
 1. Die UI sollte auch anzeigen, wofür man als Teilnehmer eingetragen wurde
