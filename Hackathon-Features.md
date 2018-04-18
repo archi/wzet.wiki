@@ -3,7 +3,7 @@ Wir planen einen Hackathon um das Tool zu verbessern.
 
 ## Datum
 
-**Vorläufiges Datum: 15 und 16. Juni**
+**Vorläufiges Datum: 16 und 17. Juni (Sa&So)**
 
 Es wird wahrscheinlich nicht jeder non-stop können (es wurden bereits Geburtstage angekündigt), aber ich denke, man muss ja nicht 48h ohne Pause am Tool arbeiten.
 Das Datum ist diskutabel, bei mir klappen die Wochenenden im Juni alle etwa gleich gut.
