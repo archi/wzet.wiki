@@ -48,3 +48,21 @@ Dazu darf gerne jeder einfach eine eigene Liste anlegen; doppeltes/widersprüchl
 6. Übernahme des aktuellen Stands für das letzte Essen gemäß Punkt 2 als Vorkonfig beim Eintragen des Einkaufs. Dadurch "Crowdsourcing", weniger Arbeit für den Eintragenden.
 7. In Reminder-Mails passende links zu "hier kannst du dich eintragen"
 8. Bzgl. Archis Punkt zu Rezepten: Evtl. ein Rezept-Dump-Place für Dinge, die wir neu probiert haben und die sich als lecker erwiesen haben. Prio low. Weil macht doch kaum jemand, selbst wenn es den Platz dann mal geben sollte.
+
+## 17
+**Vorweg: Termin passt bei mir nicht, ich bin auf der cebit höchstwahrscheinlich, aber grundsätzlich schon Lust, sofern es nicht mit Embedded Systems Projekt kollidiert. Mit PHP habe ich nur sehr wenig Erfahrung und arbeite generell eher mit anderen Backends (nodejs, tornado). Dafür habe ich einigermaßen Paxis mit Frontend, insb. bezüglich AngularJS wahrscheinlich am meisten hier (zumindest werde ich immer irritiert angeschaut, wenn ich was von angular erzähle). *
+Nach einer flüchtigen Analyse der bisherigen Koch-Mail-Interaktionen ergeben sich drei problematische Use-Cases:
+1. Feststellung der geplanten Anwesenheit
+2. History Irritation aka warum bin ich auf einmal Platz X mit Wert Y
+3. Rezept-Vote
+4. "Wer hat das Rezept für Gericht X"
+
+Demnach also die Kern-Features:
+1. "default da" option für eigenen Account (also am besten: Festlegung des eigenen default-Wertes von 0 bis beliebig [2 z.b. für "default da und +1"]), "teilnehmen/nicht teilnehmen/+X" Link in der Kochmail, automatischer Broadcast der eingetragenen (voraussichtlich anwesenden) Personen am Donnerstag als Liste für die Einkäufer.
+2. Broadcast an alle betroffenen Personen nach Käufereintrag
+3. Dynamische GUI mit History. Alle Einkäufe als einzelnes Item [Einkäufer, Teilnehmerzahl, Preis], anklickbar für volle Ansicht) und Sortierfunktionen (Preis (pro Person) > X, bestimmter Teilnehmer, Einkäufer). Bonuspunkte für einigermaßen ansprechende GUI.
+4. Automatische Umfrage laufend bis jeweils nächsten Donnerstag(wobei ich fürchte, dass das kaum genutzt werden wird), mit entweder Eintrag hinzufügen oder +1 für bestehenden Eintrag, idealerweise auch mit namentlich. 
+5. Eigene section für bekannte Klassiker, für die wir kein online-Rezept haben (bspw. Jambalaya). Das braucht nicht fancy zu sein, da reichen auch einfach ein paar Links zu ner txt.
+6. Sofern die Leute das privacy-mäßig mitmachen: Zwei Sections im Profil, "Unverträglichkeit" und "Abneigung". Der Käufer sollte dann gemäß der Liste von Punkt 1 eine Zusammenfassung aller vorliegenden Unverträglichkeiten und Abneigungen einsehen können.
+
+Auch wenn ich hier mehrfach von Käufer spreche, ergibt es mMn keinen Sinn, da großartig noch eine Verwaltung einzubauen und diese Information zu verstecken. Zumal wir dann noch einen Mechanismus bräuchten zum (vorläufigen) Eintragen des Käufers und/oder Fahrers (häufiger Teams) und Übertragen, wenn kurzfristig eine andere Person einkaufen geht. Diese Infos (Anwesenheit, Merge (Punkt 6), Rezeptvote) sollten einfach public auf der Seite sein (nach login). 
