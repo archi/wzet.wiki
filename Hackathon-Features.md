@@ -41,10 +41,10 @@ Dazu darf gerne jeder einfach eine eigene Liste anlegen; doppeltes/widersprüchl
 
 ## Go
 1. Möglichkeit, für den eigenen Account festzulegen "default da", "default nicht da", "no default", ggf. sogar mit +X, also "default da mit +1" für z.B. Pascal
-2. Möglichkeit, für konkretes Event für jede Person festzulegen "da", "nicht da", "noch unklar", mit +X
-3. Übernahme der Defaults aus 1 nach 2 am Donnerstag gegen 22 Uhr
-4. Möglichkeit, festzulegen, wer einkaufen fährt bzw. wer bezahlt. Nervmails an nur diese Person ab Freitag abends, bis Einkauf eingetragen wird. Hinsichtlich Punkt 3 Unterscheidung zwischen "wer einkaufen fährt" und "wer einkaufen war". Drop der letztgenannten Info erst, wenn eingetragen wurde, nicht schon donnerstags 22 Uhr.
-5. Übernahme des jeweils aktuellen Stands aus Punkt 2 in die bestehenden Reminder-Mails
-6. Übernahme des aktuellen Stands aus Punkt 2 als Vorkonfig beim Eintragen. Dadurch "Crowdsourcing", weniger Arbeit für den Eintragenden.
+2. Zwei rollierende Datensätze für letztes und nächstes Essen mit der Möglichkeit, für jede Person festzulegen "da", "nicht da", "noch unklar", mit +X
+3. Rollieren am Donnerstag gegen 22 Uhr, d.h. impliziter "Drop" der ehemals letzten (jetzt vorletzten) Woche, kopieren der aktuellen Daten über die der letzten Woche ("Shift"), übernahme der Defaults aus 1 für das nächste Essen ("Init")
+4. Möglichkeit, festzulegen, wer einkaufen fährt bzw. wer bezahlt. Nervmails an nur diese Person ab Freitag abends, bis Einkauf von letzter Woche eingetragen wird.
+5. Übernahme des jeweils aktuellen Stands für das nächste Essen gemäß Punkt 2 in die bestehenden Reminder-Mails
+6. Übernahme des aktuellen Stands für das letzte Essen gemäß Punkt 2 als Vorkonfig beim Eintragen des Einkaufs. Dadurch "Crowdsourcing", weniger Arbeit für den Eintragenden.
 7. In Reminder-Mails passende links zu "hier kannst du dich eintragen"
 8. Bzgl. Archis Punkt zu Rezepten: Evtl. ein Rezept-Dump-Place für Dinge, die wir neu probiert haben und die sich als lecker erwiesen haben. Prio low. Weil macht doch kaum jemand, selbst wenn es den Platz dann mal geben sollte.
