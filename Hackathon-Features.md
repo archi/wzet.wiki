@@ -48,6 +48,7 @@ Dazu darf gerne jeder einfach eine eigene Liste anlegen; doppeltes/widersprüchl
 6. Übernahme des aktuellen Stands für das letzte Essen gemäß Punkt 2 als Vorkonfig beim Eintragen des Einkaufs. Dadurch "Crowdsourcing", weniger Arbeit für den Eintragenden.
 7. In Reminder-Mails passende links zu "hier kannst du dich eintragen"
 8. Bzgl. Archis Punkt zu Rezepten: Evtl. ein Rezept-Dump-Place für Dinge, die wir neu probiert haben und die sich als lecker erwiesen haben. Prio low. Weil macht doch kaum jemand, selbst wenn es den Platz dann mal geben sollte.
+9. Them Umlautz gone boom! Fix this!
 
 ## 17
 *Vorweg: Termin passt bei mir nicht, ich bin auf der cebit höchstwahrscheinlich, aber grundsätzlich schon Lust, sofern es nicht mit Embedded Systems Projekt kollidiert. Mit PHP habe ich nur sehr wenig Erfahrung und arbeite generell eher mit anderen Backends (nodejs, tornado). Dafür habe ich einigermaßen Paxis mit Frontend, insb. bezüglich AngularJS wahrscheinlich am meisten hier (zumindest werde ich immer irritiert angeschaut, wenn ich was von angular erzähle).*
