@@ -38,6 +38,7 @@ Dazu darf gerne jeder einfach eine eigene Liste anlegen; doppeltes/widersprüchl
 1. Dispute Funktion, falls mal jemand nicht da war (resolve via vote?)
 1. Jemand hatte mal vorgeschlagen, dass man auch Rezept-Link(s) setzen können könnte
 1. Nutzer "ghosten"
+1. Geld senden
 
 ## Go
 1. Möglichkeit, für den eigenen Account festzulegen "default da", "default nicht da", "no default", ggf. sogar mit +X, also "default da mit +1" für z.B. Pascal
