@@ -55,7 +55,7 @@ Dazu darf gerne jeder einfach eine eigene Liste anlegen; doppeltes/widersprüchl
 *Vorweg: Termin passt bei mir nicht, ich bin auf der cebit höchstwahrscheinlich, aber grundsätzlich schon Lust, sofern es nicht mit Embedded Systems Projekt kollidiert. Mit PHP habe ich nur sehr wenig Erfahrung und arbeite generell eher mit anderen Backends (nodejs, tornado). Dafür habe ich einigermaßen Paxis mit Frontend, insb. bezüglich AngularJS wahrscheinlich am meisten hier (zumindest werde ich immer irritiert angeschaut, wenn ich was von angular erzähle).*
 
 
-Nach einer flüchtigen Analyse der bisherigen Koch-Mail-Interaktionen ergeben sich drei problematische Use-Cases:
+Nach einer flüchtigen Analyse der bisherigen Koch-Mail-Interaktionen ergeben sich vier problematische Use-Cases:
 1. Feststellung der geplanten Anwesenheit
 2. History Irritation aka warum bin ich auf einmal Platz X mit Wert Y
 3. Rezept-Vote
